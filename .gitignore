@@ -68,7 +68,6 @@ bench_pca_solvers.csv
 *.prefs
 .pydevproject
 .idea
-.vscode
 # used by pyenv
 .python-version
 
@@ -95,4 +94,5 @@ sklearn-env/
 jupyterlite_contents
 
 # file recognised by vscode IDEs containing env variables
-.env
+config.bat
+node_modules
